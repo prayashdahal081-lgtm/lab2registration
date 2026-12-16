@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information and Registration</title>
+</head>
+<body>
+
+    <header>
+        <h1>Student Information System</h1>
+        <p>Student Records and Registration Form</p>
+    </header>
+
+    <nav>
+        <a href="#students">Student Information</a> |
+        <a href="#registration">Registration Form</a>
+    </nav>
+
+    <main>
+        <section id="students">
+            <h2>Student Information Table</h2>
+
+            <table border="1" cellpadding="10">
+                <caption>Student Records</caption>
+
+                <thead>
+                    <tr>
+                        <th colspan="5">College Student Details</th>
+                    </tr>
+                    <tr>
+                        <th>Roll No.</th>
+                        <th>Full Name</th>
+                        <th>Email</th>
+                        <th>Program</th>
+                        <th>Gender</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>Ram Sharma</td>
+                        <td>ram@gmail.com</td>
+                        <td>CSIT</td>
+                        <td>Male</td>
+                    </tr>
+
+                    <tr>
+                        <td>102</td>
+                        <td>Sita Thapa</td>
+                        <td>sita@gmail.com</td>
+                        <td>BCA</td>
+                        <td>Female</td>
+                    </tr>
+
+                    <tr>
+                        <td>103</td>
+                        <td>Hari Gurung</td>
+                        <td>hari@gmail.com</td>
+                        <td>CSIT</td>
+                        <td>Male</td>
+                    </tr>
+
+                    <tr>
+                        <td>104</td>
+                        <td>Gita Rai</td>
+                        <td>gita@gmail.com</td>
+                        <td>BIM</td>
+                        <td>Female</td>
+                    </tr>
+
+                    <tr>
+                        <td>105</td>
+                        <td>Ramesh Karki</td>
+                        <td>ramesh@gmail.com</td>
+                        <td>BCA</td>
+                        <td>Male</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        
+        <section id="registration">
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="fullname"
+                       placeholder="Enter your full name"
+                       minlength="3" required>
+                <br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+                <br><br>
+
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter phone number"
+                       pattern="[0-9]{10}"
+                       title="Enter a 10-digit phone number" required>
+                <br><br>
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob" required>
+                <br><br>
+                <label>Gender:</label><br>
+                <input type="radio" id="male" name="gender" value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+                <br><br>
+
+                <label for="program">Select Program:</label><br>
+                <select id="program" name="program" required>
+                    <option value="">--Select Program--</option>
+                    <option value="CSIT">BSc CSIT</option>
+                    <option value="BCA">BCA</option>
+                    <option value="BIM">BIM</option>
+                    <option value="BBM">BBM</option>
+                </select>
+                <br><br>
+
+                <label>Interests:</label><br>
+
+                <input type="checkbox" id="coding" name="interests" value="Coding">
+                <label for="coding">Coding</label>
+
+                <input type="checkbox" id="sports" name="interests" value="Sports">
+                <label for="sports">Sports</label>
+
+                <input type="checkbox" id="music" name="interests" value="Music">
+                <label for="music">Music</label>
+
+                <input type="checkbox" id="reading" name="interests" value="Reading">
+                <label for="reading">Reading</label>
+                <br><br>
+
+                <label for="address">Address:</label><br>
+                <textarea id="address" name="address"
+                          rows="4" cols="30"
+                          placeholder="Enter your address"
+                          minlength="5" required></textarea>
+                <br><br>
+
+                <input type="submit" value="Register">
+                <input type="reset" value="Reset">
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student Information System. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
